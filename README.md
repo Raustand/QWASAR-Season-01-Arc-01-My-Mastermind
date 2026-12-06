@@ -2,22 +2,24 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+/* What is the problem? And where is the challenge?
 
 ## Description
-TODO - How have you solved the problem?
+/* How have you solved the problem?
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
+/* How to install your project? npm install? make? make re?
 
 ## Usage
-TODO - How does it work?
-```
-./my_project argument1 argument2
+/* How does it work? */
+Run the game with optional secret code (-c) and attempt limit (-t) flags:
+
+```bash
+./my_mastermind -c "0123" -t 10
 ```
 
 ### The Core Team
-
+Tessoh Tchinda Raustand(raustand_t)
 
 <span><i>Made at <a href='https://qwasar.io'>Qwasar SV -- Software Engineering School</a></i></span>
 <span><img alt='Qwasar SV -- Software Engineering School's Logo' src='https://storage.googleapis.com/qwasar-public/qwasar-logo_50x50.png' width='20px' /></span>
